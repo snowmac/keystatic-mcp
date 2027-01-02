@@ -1,0 +1,9 @@
+{
+  "name": "keystatic-mcp",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "rules": [{ "type": "Text", "globs": ["**/*.mdoc"], "fallthrough": true }],
+  "kv_namespaces": [{ "binding": "OAUTH_KV" }],
+  "vars": { "PUBLIC_URL": "https://example.invalid", "ALLOWED_EMAILS": "" }
+}
